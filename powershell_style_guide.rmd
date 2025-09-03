@@ -1,0 +1,35 @@
+PowerShell Style Guide
+
+Date: 03 September 2025
+################################################################
+Name: PowerShell Style Guide
+Purpose: This document outlines coding conventions and best practices for writing clean, maintainable, and consistent PowerShell scripts within HQIU.
+Lead Developer: Rich Gillett 
+Additional Contributors:
+################################################################
+1. Naming Conventions
+- Use snake_case for variable and function names (e.g., log_file, rename_folder).
+- Use PascalCase for cmdlets and parameters (e.g., Get-ChildItem, -Recurse).
+- Be descriptive and consistent. Avoid cryptic or overly short names.
+2. Script Header
+Include a header block at the top of each script to document its purpose and authorship.
+3. Formatting and Layout
+- Use 4 spaces for indentation. Avoid tabs.
+- Place opening braces { on the same line } as the statement.
+- Place closing braces { on a new line }.
+- Limit line length to 115 characters.
+- Break long lines after pipes (|), commas, or logical operators.
+4. Cmdlet and Parameter Usage
+- Use full cmdlet names (e.g., Get-ChildItem, not gci).
+- Avoid positional parameters; always name them explicitly.
+- Use approved verbs for custom functions (e.g., Get, Set, Rename, Remove).
+5. Commenting and Documentation
+- Use comment-based help for functions.
+- Comment why and what the code does, especially for logic or calculations.
+- Use comments to explain folder naming conventions, regex logic, and error handling.
+6. Error Handling
+- Use try {} / catch {} blocks to handle exceptions gracefully.
+- Log errors with meaningful messages and timestamps.
+7. Logging
+- Use a consistent logging format with timestamps.
+- Store logs in a file named script_name_log.txt in the working directory.
